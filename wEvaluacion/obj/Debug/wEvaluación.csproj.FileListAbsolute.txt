@@ -1,0 +1,9 @@
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\bin\Debug\wEvaluacion.exe.config
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\bin\Debug\wEvaluacion.exe
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\bin\Debug\wEvaluacion.pdb
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluación.csproj.AssemblyReference.cache
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluacion.Properties.Resources.resources
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluación.csproj.GenerateResource.cache
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluación.csproj.CoreCompileInputs.cache
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluacion.exe
+C:\Users\Usuario\source\repos\wEvaluacion\wEvaluacion\obj\Debug\wEvaluacion.pdb
